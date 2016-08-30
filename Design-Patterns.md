@@ -1,5 +1,3 @@
-# Design Patterns
-
 ## Creational
 
 ### 1. Factory Method
